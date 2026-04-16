@@ -1,0 +1,491 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{96C3E919-2F28-42DE-B3A1-07F44A39CE33}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>APM</RootNamespace>
+    <AssemblyName>APM</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>\\abssrvfs01\InHouseApps\PDApplications\ClickOnce\APM\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>\\abssrvfs01\InHouseApps\PDApplications\ClickOnce\APM\</InstallUrl>
+    <PublisherName>Acero PD Department</PublisherName>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>BV.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CADImport">
+      <HintPath>C:\Users\pramod.maharajan\Documents\CAD .NET 15\bin\CADImport.dll</HintPath>
+    </Reference>
+    <Reference Include="ComponentFactory.Krypton.Ribbon">
+      <HintPath>..\..\..\..\1. Krypton-master\Krypton-master\Bin\ComponentFactory.Krypton.Ribbon.dll</HintPath>
+    </Reference>
+    <Reference Include="ComponentFactory.Krypton.Toolkit">
+      <HintPath>..\..\..\..\1. Krypton-master\Krypton-master\Bin\ComponentFactory.Krypton.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="FAS">
+      <HintPath>..\..\1008.AFAS\FAS\bin\Debug\FAS.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroSet UI, Version=2.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\MetroSet_UI.2.0.0\lib\net45\MetroSet UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.3650.58, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.3650.58\lib\net462\Microsoft.Web.WebView2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.3650.58, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.3650.58\lib\net462\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.3650.58, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.3650.58\lib\net462\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Prm_EncryptionDecryption">
+      <HintPath>..\..\..\000.Prm_EncryptionDecryption\Prm_EncryptionDecryption\bin\Debug\Prm_EncryptionDecryption.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AllForms\AssemblyPartList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\AssemblyPartList.Designer.cs">
+      <DependentUpon>AssemblyPartList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\DwgCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\DwgCheck.Designer.cs">
+      <DependentUpon>DwgCheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\ERPCheck.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\ERPCheck.Designer.cs">
+      <DependentUpon>ERPCheck.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\FASViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\FASViewer.Designer.cs">
+      <DependentUpon>FASViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\BuyOutList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\BuyOutList.Designer.cs">
+      <DependentUpon>BuyOutList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\FinanceReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\FinanceReport.Designer.cs">
+      <DependentUpon>FinanceReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\NCRSys.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\NCRSys.Designer.cs">
+      <DependentUpon>NCRSys.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\MaterialList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\MaterialList.Designer.cs">
+      <DependentUpon>MaterialList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\ReleaseMsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\ReleaseMsg.Designer.cs">
+      <DependentUpon>ReleaseMsg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\SearchTool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\SearchTool.Designer.cs">
+      <DependentUpon>SearchTool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\TouchUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\TouchUp.Designer.cs">
+      <DependentUpon>TouchUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\XLReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\XLReports.Designer.cs">
+      <DependentUpon>XLReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\PaintFinish.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\PaintFinish.Designer.cs">
+      <DependentUpon>PaintFinish.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\SheetingData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\SheetingData.Designer.cs">
+      <DependentUpon>SheetingData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllForms\SplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\SplashScreen.designer.cs">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AppCode\ActiveDirectory.cs" />
+    <Compile Include="AppCode\Cart.cs" />
+    <Compile Include="AppCode\emailSender.cs" />
+    <Compile Include="AppCode\ExcelRelated.cs" />
+    <Compile Include="AppCode\ExplorerWindowPos.cs" />
+    <Compile Include="AppCode\Impersonation.cs" />
+    <Compile Include="AppCode\Impersonator.cs" />
+    <Compile Include="AppCode\PrmDelegates.cs" />
+    <Compile Include="AllForms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllForms\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DBClasses\DBInsert.cs" />
+    <Compile Include="DBClasses\DBReader.cs" />
+    <Compile Include="DBClasses\DBUpdate.cs" />
+    <Compile Include="DBClasses\SqlServerDB.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TheContainer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TheContainer.Designer.cs">
+      <DependentUpon>TheContainer.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AllForms\AssemblyPartList.resx">
+      <DependentUpon>AssemblyPartList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\DwgCheck.resx">
+      <DependentUpon>DwgCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\ERPCheck.resx">
+      <DependentUpon>ERPCheck.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\FASViewer.resx">
+      <DependentUpon>FASViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\BuyOutList.resx">
+      <DependentUpon>BuyOutList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\FinanceReport.resx">
+      <DependentUpon>FinanceReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\NCRSys.resx">
+      <DependentUpon>NCRSys.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\MaterialList.resx">
+      <DependentUpon>MaterialList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\ReleaseMsg.resx">
+      <DependentUpon>ReleaseMsg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\SearchTool.resx">
+      <DependentUpon>SearchTool.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\TouchUp.resx">
+      <DependentUpon>TouchUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\XLReports.resx">
+      <DependentUpon>XLReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\PaintFinish.resx">
+      <DependentUpon>PaintFinish.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\SheetingData.resx">
+      <DependentUpon>SheetingData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllForms\SplashScreen.resx">
+      <DependentUpon>SplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="TheContainer.resx">
+      <DependentUpon>TheContainer.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\import.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\review.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Outlook">
+      <Guid>{00062FFF-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>9</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Go-back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Export.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PD Logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ExcelImg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Proceed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Graf.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\next.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PartT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AssemblyT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BuyOut.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Sht.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\AceroA.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackStrip-Blue.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackStrip-Bot.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BackStrip-Top.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\send.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PFPrimary.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PFSecondary.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Graf1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search001.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ora.png" />
+    <None Include="Resources\Ora1.png" />
+    <None Include="Resources\Ignore.png" />
+    <None Include="Resources\Force.png" />
+    <None Include="Resources\refresh.png" />
+    <None Include="Resources\close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BV.ico" />
+    <None Include="Resources\BR.png" />
+    <None Include="Resources\attachm1.png" />
+    <None Include="Resources\attachm.png" />
+    <None Include="Resources\fileType1.png" />
+    <None Include="Resources\task1.png" />
+    <None Include="Resources\fileType.png" />
+    <None Include="Resources\task.png" />
+    <None Include="Resources\NCR1.png" />
+    <None Include="Resources\Filter.png" />
+    <None Include="Resources\tickGn.png" />
+    <None Include="Resources\attach.png" />
+    <None Include="Resources\delete.png" />
+    <None Include="Resources\close1.png" />
+    <None Include="Resources\Add1.png" />
+    <None Include="Resources\BU.png" />
+    <None Include="Resources\Folder.png" />
+    <None Include="Resources\Warning.png" />
+    <None Include="Resources\edit.png" />
+    <None Include="Resources\Save2.png" />
+    <None Include="Resources\right.png" />
+    <None Include="Resources\Add.png" />
+    <None Include="Resources\MatList.png" />
+    <None Include="Resources\mailyes.png" />
+    <None Include="Resources\mailno.png" />
+    <None Include="Resources\downloader.png" />
+    <None Include="Resources\_ok.png" />
+    <None Include="Resources\BV.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Microsoft.Web.WebView2.1.0.3650.58\build\Microsoft.Web.WebView2.targets" Condition="Exists('..\packages\Microsoft.Web.WebView2.1.0.3650.58\build\Microsoft.Web.WebView2.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Web.WebView2.1.0.3650.58\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Web.WebView2.1.0.3650.58\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
+</Project>
